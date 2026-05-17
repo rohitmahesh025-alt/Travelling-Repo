@@ -1,0 +1,82 @@
+website:
+  name: "WanderWorld Travels"
+  tagline: "Explore the world with comfort and adventure"
+  theme:
+    primary_color: "#0A74DA"
+    secondary_color: "#F4B400"
+    font: "Poppins"
+
+  navigation:
+    - Home
+    - Destinations
+    - Packages
+    - About Us
+    - Contact
+
+  homepage:
+    hero_section:
+      title: "Discover Amazing Places"
+      subtitle: "Book your next adventure today"
+      background_image: "images/beach.jpg"
+      button_text: "Explore Now"
+
+    featured_destinations:
+      - name: "Paris"
+        country: "France"
+        price: "$1200"
+        image: "images/paris.jpg"
+
+      - name: "Bali"
+        country: "Indonesia"
+        price: "$950"
+        image: "images/bali.jpg"
+
+      - name: "Dubai"
+        country: "UAE"
+        price: "$1500"
+        image: "images/dubai.jpg"
+
+    services:
+      - Flight Booking
+      - Hotel Reservation
+      - Tour Guides
+      - Travel Insurance
+
+  packages:
+    - package_name: "Romantic Paris Tour"
+      duration: "5 Days"
+      price: "$1200"
+      includes:
+        - Hotel
+        - Breakfast
+        - City Tour
+
+    - package_name: "Bali Adventure"
+      duration: "7 Days"
+      price: "$950"
+      includes:
+        - Resort Stay
+        - Water Sports
+        - Airport Pickup
+
+  testimonials:
+    - customer: "John Doe"
+      review: "Amazing experience and excellent service!"
+      rating: 5
+
+    - customer: "Sarah Lee"
+      review: "Best travel agency for family trips."
+      rating: 4.8
+
+  contact:
+    email: "support@wanderworld.com"
+    phone: "+1-234-567-890"
+    address: "123 Travel Street, New York, USA"
+
+  social_media:
+    facebook: "facebook.com/wanderworld"
+    instagram: "instagram.com/wanderworld"
+    twitter: "twitter.com/wanderworld"
+
+  footer:
+    copyright: "© 2026 WanderWorld Travels. All rights reserved."
